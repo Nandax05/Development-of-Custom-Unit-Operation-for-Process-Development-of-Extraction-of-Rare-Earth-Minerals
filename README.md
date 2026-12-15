@@ -10,7 +10,7 @@ This project was collaboratively developed by:
 
 ### Equal Contributions
 
-All four authors contributed equally to the conceptualization, mathematical modelling, development, implementation, simulation, and validation of this project.
+All Three authors contributed equally to the conceptualization, mathematical modelling, development, implementation, simulation, and validation of this project.
 
 All authors share equal academic credit for this work.
 
